@@ -16,3 +16,7 @@ deploy/bench/bench.env
 .fleet.lock
 deploy/prod.env
 fleet.config.json
+
+# local credential copies: this repository is public
+livekit-new.txt
+deploy/prod.env.*
